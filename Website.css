@@ -1,0 +1,64 @@
+.badan {
+  background-color: lightgreen;
+}
+
+#login {
+  border: solid;
+  width: 290px;
+  font-size: 25px;
+  padding: 10px 0 0 75px;
+  margin-top: 250px;
+  background-color: #FFFFFF;
+}
+
+header {
+  background-color: lightgreen;
+  display: flex;
+  align-items: center;
+  height: 50px;
+}
+
+.first {
+  color: red;
+}
+
+.two {
+  color: blue;
+}
+
+.menu {
+  display: flex;
+  height: 50px;
+  background-color: lightblue;
+  align-items: center;
+  width: 100%;
+}
+
+button {
+  height: 35px;
+  width: 100px;
+  margin-left: 15px;
+}
+
+#keyboard-mahal,
+#keyboard-biasa {
+  position: relative;   /* jadi "acuan posisi" untuk tombol di dalamnya */
+}
+
+.keluar {
+  position: absolute;   /* keluar dari aliran normal, bisa ditaruh bebas */
+  top: 10px;             /* jarak dari atas kotak acuan */
+  right: 10px;            /* jarak dari kanan kotak acuan */
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;    /* ini yang bikin bundar */
+  border: none;
+  background-color: #333;
+  color: white;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 0;         /* menimpa margin-left dari aturan "button" umum */
+  cursor: pointer;
+}

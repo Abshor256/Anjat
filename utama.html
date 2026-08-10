@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Website.css">
+    <title>TOKO SAYA</title>
+  </head>
+  <body>
+  <div id="utama">
+    <header>
+      <h1 class="first">TOKO<span class="two">SAYA</span></h1>
+    </header>
+    <div class="menu" id="menu">
+      <nav>
+        <button onclick="home()">home</button>
+        <button onclick="market()">marketplace</button>
+        <button onclick="account()">account</button>
+      </nav>
+    </div>
+
+    <section id="home" style="display: block;">
+      <h3>Selamat datang di <span class="first">TOKO</span><span class="two">SAYA</span> di sini kami menyediakan kebutuhan rumah tangga ibuk" sekalian</h3>
+    </section>
+
+    <section id="market" style="display: none;">
+      <img src="https://media.monotaro.id/mid01/small/Kebutuhan%20Kantor/Produk%20Komputer%20%26%20Otomatisasi%20Kantor/Perlengkapan%20Komputer/Mouse%20Pad/Logitech%20Desktop%20Combo%20(Keyboard)/P102172964-1.jpg" width="100%" height="150">
+      <button onclick="beli('keyboard-mahal')">beli</button><br><br>
+
+      <img src="https://media.monotaro.id/mid01/small/Kebutuhan%20Kantor/Produk%20Komputer%20%26%20Otomatisasi%20Kantor/Peralatan%20Komputer/Logitech%20Wireless%20Desktop/lzP105681791-2.jpg" width="100%" height="150">
+      <button onclick="beli('keyboard-biasa')">beli</button><br><br>
+    </section>
+
+    <section id="keyboard-mahal" style="display: none;">
+      <img src="https://media.monotaro.id/mid01/small/Kebutuhan%20Kantor/Produk%20Komputer%20%26%20Otomatisasi%20Kantor/Perlengkapan%20Komputer/Mouse%20Pad/Logitech%20Desktop%20Combo%20(Keyboard)/P102172964-1.jpg" height="250" width="100%">
+      <button class="keluar" onclick="keluar('keyboard-mahal')">×</button>
+    </section>
+
+    <section id="keyboard-biasa" style="display: none;">
+      <img src="https://media.monotaro.id/mid01/small/Kebutuhan%20Kantor/Produk%20Komputer%20%26%20Otomatisasi%20Kantor/Peralatan%20Komputer/Logitech%20Wireless%20Desktop/lzP105681791-2.jpg" height="250" width="100%">
+      <button class="keluar" onclick="keluar('keyboard-biasa')">×</button>
+    </section>
+
+    <section id="account" style="display: none;">
+      <p>halo</p>
+    </section>
+
+    <script src="fungsi.js"></script>
+    </div>
+  </body>
+</html>
